@@ -1,0 +1,30 @@
+{
+  "name": "p2p-sync-messaging-engine",
+  "version": "1.0.0",
+  "description": "Decentralized peer-to-peer node and append-only log replication engine with Ed25519 signing, E2E encryption, Merkle-tree chunk sync, UDP/TCP discovery & transport, and CLI.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "dev": "tsc -p tsconfig.json && node dist/index.js",
+    "test": "mocha"
+  },
+  "keywords": [
+    "p2p",
+    "merkle-tree",
+    "ed25519",
+    "udp",
+    "tcp",
+    "distributed-log",
+    "mocha",
+    "typescript"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^22.10.2",
+    "mocha": "^10.8.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.2"
+  }
+}
